@@ -1,0 +1,14 @@
+Variable,Descripción,Tipo_dato,Valores_únicos,Porcentaje_faltantes,Ejemplo_real,Longitud_típica,Formato_recomendado
+AREA,Zona geográfica (Urbana/Rural),object,3,0.0%,RURAL,6 (mediana),Texto estándar
+CODIGO,Código único de identificación del establecimiento educativo,object,6007,0.0%,09-20-0067-46,13 (mediana),##-##-####-## (ej. 00-01-0158-46)
+DIRECCION,Ubicación física completa del establecimiento,object,3879,0.0%,5 TA CALLE 6-36 ZONA 2,24 (mediana),Texto estándar
+DIRECTOR,Nombre del director actual del establecimiento,object,3552,0.0%,SALOMON ELIASIB ALVAREZ CORDAN,28 (mediana),Texto estándar
+DISTRITO,Código de distrito educativo según división del MINEDUC,object,565,0.0%,01-403,6 (mediana),##-### (ej. 01-312)
+ESTABLECIMIENTO,Nombre oficial del centro educativo registrado,object,3214,0.0%,COLEGIO BLESS,37 (mediana),Texto estándar
+JORNADA,Jornadas de atención del establecimiento,object,6,0.0%,MATUTINA,8 (mediana),Texto estándar
+MODALIDAD,Modalidad educativa ofrecida,object,2,7.01%,MONOLINGUE,10 (mediana),Texto estándar
+MUNICIPIO,Nombre del municipio donde se ubica el establecimiento,object,308,0.0%,PANAJACHEL,10 (mediana),Texto estándar
+PLAN,Plan educativo implementado,object,12,0.0%,DIARIOREGULAR,13 (mediana),Texto estándar
+SECTOR,Tipo de gestión del establecimiento (Oficial/Privado),object,4,0.0%,PRIVADO,7 (mediana),Texto estándar
+SUPERVISOR,Nombre del supervisor educativo asignado,object,542,0.0%,PLINIO IVAN HERNANDEZ,28 (mediana),Texto estándar
+TELEFONO,Número de contacto principal del establecimiento,object,3845,0.72%,77718842,8 (mediana),8 dígitos sin guiones (ej. 22512759)
